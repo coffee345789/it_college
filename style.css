@@ -1,0 +1,862 @@
+/* ОБНУЛЕННЯ ТА БАЗОВІ НАЛАШТУВАННЯ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Anonymous Pro', monospace;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ЛОГОТИП ЯК ЗОБРАЖЕННЯ */
+.logo-img-wrap {
+    display: inline-block;
+    transition: opacity 0.3s ease;
+}
+
+.logo-img-wrap:hover {
+    opacity: 0.85;
+}
+
+.logo-image {
+    display: block;
+    height: 65px; /* Висота логотипу в шапці */
+    width: auto;
+    object-fit: contain;
+}
+
+.footer-logo .logo-image {
+    height: 65px; /* Логотип у підвалі робимо трохи більшим */
+}
+
+/* КНОПКИ */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 1px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-dark-teal {
+    background-color: #1A434E;
+    color: #ffffff;
+}
+
+.btn-dark-teal:hover {
+    background-color: #123038;
+}
+
+.btn-brown {
+    background-color: #432517;
+    color: #ffffff;
+}
+
+.btn-brown:hover {
+    background-color: #2F190F;
+}
+
+/* ЗАГОЛОВКИ СЕКЦІЙ */
+.section-title {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    letter-spacing: 0.5px;
+}
+
+/* HEADER (ШАПКА) */
+.header {
+    background-color: #432517;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 32px;
+    font-weight: 500;
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    opacity: 1;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.15);
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    height: 65vh;
+    background-image: url('./2.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    color: #ffffff;
+    font-size: 60px;
+    line-height: 1.25;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* PHILOSOPHY SECTION */
+.philosophy {
+    padding: 80px 0;
+}
+
+.philosophy-container {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.philosophy-content {
+    flex: 1.1;
+}
+
+.philosophy-text {
+    font-size: 32px;
+    color: #2c2c2c;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+.philosophy-image {
+    flex: 0.9;
+    height: 750px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 12px solid #3B6673; /* Синьо-зелена рамка з макета */
+}
+
+/* HITS SECTION */
+.hits {
+    padding: 40px 0 60px 0;
+}
+
+.hits-grid {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.hit-card {
+    flex: 1;
+    background-color: #E6E1DC; /* Бежевий тон карток */
+    border-radius: 14px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.hit-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-wrap {
+    height: 260px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img-wrap img {
+    max-height: 300px;
+    width: 200px;
+    object-fit: contain;
+}
+
+.card-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.hits-action {
+    text-align: right;
+}
+
+/* GALLERY SECTION */
+.gallery {
+    padding: 40px 0 80px 0;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 25px;
+}
+
+.gallery-item {
+    flex: 1;
+    height: 420px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #432517;
+    padding: 22px 0;
+    color: #ffffff;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+    font-size: 20px;
+    letter-spacing: 0.5px;
+}
+
+
+/* Особливе позиціонування фону для банера сторінки меню */
+.menu-hero {
+    background-image: url('./2.png'); /* Кавові зерна на фоні */
+    background-position: center 35%;
+}
+
+/* ГОЛОВНИЙ КОНТЕЙНЕР — створює відступи від лівого і правого країв монітора */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 50px; /* Бокові відступи */
+}
+
+/* СЕКЦІЯ МЕНЮ — робимо велику білу смугу (відступ) перед футером */
+.menu-section {
+    padding-top: 40px;
+    padding-bottom: 140px; /* Цей рядок відштовхує футер вниз від карток */
+    background-color: #ffffff;
+}
+
+/* ЗАГОЛОВОК "МЕНЮ" */
+.menu-main-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* БЛОК КАТЕГОРІЙ (ТАБИ) */
+.categories-tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 60px; /* Робить простір між кнопками та картками */
+    flex-wrap: wrap;
+}
+
+/* КНОПКИ КАТЕГОРІЙ */
+.tab-btn {
+    font-family: 'Anonymous Pro', monospace;
+    background-color: #1A434E;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 9px 23px; /* Компенсація рамки */
+}
+
+/* СІТКА ДЛЯ КАРТОК (3 колонки) */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 35px; /* Простір між картками у сітці */
+}
+
+/* КАРТКА ТОВАРУ */
+.menu-card {
+    background-color: #E6E1DC;
+    border-radius: 14px;
+    padding: 30px 20px 25px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    opacity: 1;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ОБГОРТКА КАРТИНКИ */
+.menu-card-img {
+    height: 260px; /* Велика висота картинок з макета */
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-card-img img {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+/* НАЗВА СТРАВИ */
+.menu-card-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000;
+    margin-top: auto;
+}
+
+
+
+.contacts-hero {
+    background-image: url('https://images.unsplash.com/photo-?q=80&w=1200');
+    background-position: center 35%;
+}
+
+.contacts-section {
+    padding: 80px 0 140px 0; /* Нижній відступ 140px тримає повітря до футера */
+    background-color: #ffffff;
+}
+
+.contacts-main-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: 0.5px;
+}
+
+/* Двоколонковий флекс-контейнер */
+.contacts-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* Ліва частина: Текст та кнопка */
+.contacts-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.info-block h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.info-block p {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 22px;
+    line-height: 1.6;
+    color: #000000;
+}
+
+/* Стиль кнопки "Забронювати столик" з макета */
+.btn-book {
+    align-self: flex-start;
+    background-color: #362013; /* Темно-коричневий фірмовий відтінок */
+    color: #ffffff;
+    border: none;
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-book:hover {
+    background-color: #24140b;
+}
+
+.btn-book:active {
+    transform: scale(0.98);
+}
+
+/* Права частина: Карта */
+.contacts-map {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.map-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+
+.contacts-hero {
+    background-image: url('./2.png');
+    background-position: center 35%;
+}
+
+.contacts-section {
+    padding: 80px 0 140px 0; /* Нижній відступ 140px тримає повітря до футера */
+    background-color: #ffffff;
+}
+
+.contacts-main-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: 0.5px;
+}
+
+/* Двоколонковий флекс-контейнер */
+.contacts-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* Ліва частина: Текст та кнопка */
+.contacts-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.info-block h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.info-block p {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #000000;
+}
+
+/* Стиль кнопки "Забронювати столик" з макета */
+.btn-book {
+    align-self: flex-start;
+    background-color: #362013; /* Темно-коричневий фірмовий відтінок */
+    color: #ffffff;
+    border: none;
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-book:hover {
+    background-color: #24140b;
+}
+
+.btn-book:active {
+    transform: scale(0.98);
+}
+
+/* Права частина: Карта */
+.contacts-map {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.map-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+
+/* Темний напівпрозорий фон на всю сторінку */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+/* Коли модалка відкрита, додаємо цей клас через JS */
+.modal-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Вікно форми */
+.modal-window {
+    background-color: #ffffff;
+    background-color: #E6E1DC; /* Ніжна кавово-бежева підкладка під стиль карток */
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    transform: translateY(-30px);
+    transition: transform 0.4s ease;
+}
+
+.modal-overlay.open .modal-window {
+    transform: translateY(0);
+}
+
+/* Кнопка закриття (хрестик) */
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: #362013;
+}
+
+.modal-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #362013;
+    margin-bottom: 10px;
+}
+
+.modal-subtitle {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Елементи форми */
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.form-group input {
+    font-family: 'Anonymous Pro', monospace;
+    padding: 12px;
+    border: 1px solid #bcaba0;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #000000;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #362013;
+}
+
+/* Ряд для дати та часу разом */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* Кнопка відправки форми всередині модалки */
+.btn-submit-booking {
+    background-color: #1A434E; /* Контрастний темний аквамарин */
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit-booking:hover {
+    background-color: #123038;
+}
+
+
+/* Права частина: Контейнер для карти */
+.contacts-map {
+    flex: 1;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05); /* Додасть м'яку тінь навколо карти, щоб вона виділялася */
+    border-radius: 12px;
+}
+
+/* Стилізуємо сам iframe всередині контейнера */
+.contacts-map iframe {
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+
+
+/* ==========================================================================
+   АДАПТИВНА ВЕРСТКА ДЛЯ СМАРТФОНІВ (Ширина екрана до 375px та мобільні)
+   ========================================================================== */
+/* ==========================================================================
+   ПОВНЕ ТА ЖОРСТКЕ СКИДАННЯ ДЛЯ МОБІЛЬНИХ (ДО 480px ТА КОРЕКТНИЙ 375px)
+   ========================================================================== */
+@media (max-width: 480px) {
+
+    /* 1. Скидаємо фіксовану ширину, яка зсувала сайт ліворуч */
+    html, body {
+        width: 100% !important;
+        overflow-x: hidden; /* Ховаємо білу діру праворуч */
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+        padding: 0 20px !important; /* Нормальні бокові поля */
+        margin: 0 auto !important;
+    }
+
+    /* 2. HEADER — вирівнюємо все по центру рівними блоками */
+    .header-container {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        padding: 15px 0 !important;
+    }
+
+    .nav {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        gap: 20px !important;
+        width: 100% !important;
+    }
+
+    /* 3. HERO BANNER — розтягуємо на весь екран */
+    .hero {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 60px 0 !important;
+        box-sizing: border-box;
+    }
+
+    .hero-title {
+        font-size: 22px !important;
+        line-height: 1.4 !important;
+        text-align: center !important;
+        white-space: normal !important; /* Дозволяємо тексту нормально переноситися */
+    }
+
+    /* 4. ГОЛОВНА СТОРІНКА (Про нас / Текст з картинкою) */
+    /* Якщо у тебе там стоїть flex для тексту і картинки чашки — ставимо в один стовпчик */
+    .about-section-wrapper, 
+    .about-container,
+    section .container > div { 
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 25px !important;
+    }
+
+    /* Скидаємо фіксовані розміри з блоків тексту, які не давали йому розправитися */
+    .about-text, .contacts-info {
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: left !important;
+    }
+
+    .about-text p {
+        font-size: 15px !important;
+        line-height: 1.6 !important;
+        text-align: justify !important; /* Щоб моноширинний текст виглядав акуратно */
+    }
+
+    /* Картка з великою чашкою кави */
+    .about-img, .about-image-wrap {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .about-img img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* 5. ХІТИ ТА МЕНЮ (Картки стають на повну ширину екрана) */
+    .menu-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important; /* Тільки одна колонка! */
+        width: 100% !important;
+        gap: 20px !important;
+    }
+
+    .menu-card {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .categories-tabs {
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+
+    .tab-btn {
+        font-size: 13px !important;
+        padding: 6px 12px !important;
+    }
+
+    /* 6. КОНТАКТИ ТА КАРТА */
+    .contacts-wrapper {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px !important;
+        width: 100% !important;
+    }
+
+    .contacts-map {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 280px !important;
+    }
+
+    .contacts-map iframe {
+        height: 280px !important;
+    }
+
+    .btn-book {
+        width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    /* 7. FOOTER */
+    .footer-container {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+    }
+}
